@@ -10,8 +10,8 @@ My current research focuses on large language models in the biomedical and journ
 
 ## Selected projects
 
-### BioRelFact
-Biomedical relation and factuality detection, including the BioRelFact dataset and evaluation setup.
+### RELATE
+Biomedical relation and factuality detection, including the creation of BioRelFact dataset and evaluation setup. The work was done within an industry project with Bayer.
 
 First author of the accompanying LREC 2026 paper:
 
