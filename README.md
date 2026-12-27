@@ -39,4 +39,4 @@ Research on trustworthy and inclusive NLP, with a focus on:
 
 ## Research interests
 
-Natural Language Processing · Information Extraction · Text Classification · Text Generation · Large Language Models · Factuality · Relation Extraction · Evaluation · Trustworthy NLP
+Natural Language Processing · Biomedical NLP · NLP for Journalists · Information Extraction · Text Generation · Dataset Generation · Evaluation · Trustworthy NLP · Linguistic Analysis
